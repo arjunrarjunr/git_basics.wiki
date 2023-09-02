@@ -21,12 +21,18 @@ git push –u origin master"]
 G["REMOTE
 REPOSITORY"]
 
-H["Creating Local repository
-git init
-"]
+H["git init"]
 
 I["Cloning Local repo from remote repo
 git clone git@github.com:user_name/repo_name.git"]
+
+subgraph CLONING
+I
+end
+
+subgraph Creating Local repository
+H
+end
 
 A-->H;
 H-->E;
