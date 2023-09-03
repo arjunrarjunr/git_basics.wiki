@@ -25,7 +25,7 @@ subgraph CLONING
 I
 end
 
-subgraph Creating Local repository
+subgraph Creating_Local_repository
 H
 end
 
@@ -41,15 +41,16 @@ subgraph COMMIT
 D
 end
 
-
+A-->Creating_Local_repository;
+Creating_Local_repository-->E;
 A-->STAGING;
 STAGING-->C;
 C-->COMMIT;
 COMMIT-->E;
 E-->PUSH;
-PUSH-->G;
 G-->CLONING;
-CLONING-->A;
+CLONING-->E;
+PUSH-->G;
 
 
 ```
