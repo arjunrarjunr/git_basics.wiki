@@ -1,4 +1,4 @@
-Certainly! Git is a distributed version control system that helps developers track changes in their code, collaborate with others, and manage project versions efficiently. Here's a high-level overview with some simple images:
+Git is a distributed version control system that helps developers track changes in their code, collaborate with others, and manage project versions efficiently. Here's a high-level overview with some simple explanation:
 
 1. **Local Repository:**
    - Git starts with a local repository on your computer. This is where your project files and version history are stored.
