@@ -12,3 +12,4 @@ The `git init` command is used to initialize a new local Git repository. When yo
 
    - `git init` creates a new subfolder within your existing project that houses the internal data structure required for version control. This subfolder is named `.git` and is hidden.
 
+![Screenshot from 2024-01-18 10-59-47](https://github.com/arjunrarjunr/git_basics/assets/95286973/6584aee4-891c-4411-8fdd-d8d489be2bf9)
