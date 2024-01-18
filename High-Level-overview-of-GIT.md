@@ -32,4 +32,4 @@ Git is a distributed version control system that helps developers track changes 
    - In collaborative environments, developers often use pull requests to propose changes, discuss them, and eventually merge the changes into the main branch.
 
 
-These images provide a simplified overview of key Git concepts. Remember that Git offers a powerful set of features for version control and collaboration, and these basics can be expanded upon as you delve deeper into its functionalities.
+These descriptions provide a simplified overview of key Git concepts. Remember that Git offers a powerful set of features for version control and collaboration, and these basics can be expanded upon as you delve deeper into its functionalities.
